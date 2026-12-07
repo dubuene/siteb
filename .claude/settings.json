@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init *)",
+      "PowerShell(mkdir -Force c:\\\\Users\\\\marcK\\\\Herd\\\\siteb\\\\.github\\\\workflows)"
+    ]
+  }
+}

@@ -2,7 +2,10 @@
   "permissions": {
     "allow": [
       "Bash(git init *)",
-      "PowerShell(mkdir -Force c:\\\\Users\\\\marcK\\\\Herd\\\\siteb\\\\.github\\\\workflows)"
+      "PowerShell(mkdir -Force c:\\\\Users\\\\marcK\\\\Herd\\\\siteb\\\\.github\\\\workflows)",
+      "Bash(git pull *)",
+      "Bash(git checkout *)",
+      "Bash(firebase apphosting:secrets:grantaccess FIREBASE_SERVICE_ACCOUNT --backend siteb)"
     ]
   }
 }
